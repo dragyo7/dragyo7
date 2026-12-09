@@ -21,7 +21,7 @@
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=4000&pause=1000&center=true&vCenter=true&width=900&lines=Hello+There;I'm+Abhyudaya;CS+Student+%7C+Builder+%7C+AI+Explorer;Building+AI-Powered+Learning+Systems;Learning+in+Public" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=18&duration=4000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=50&lines=Hello+There;I'm+Abhyudaya;CS+Student+%7C+Builder+%7C+AI+Explorer;Building+AI-Powered+Learning+Systems;Learning+in+Public" />
 </p>
 <!-- ================================================= -->
 <!--  HEADER                                           -->
@@ -170,17 +170,24 @@ and improving through consistent, intentional work.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light-compact.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light.svg" />
-    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark.svg" width="100%" alt="My contribution graph as a space shooter game: a ship shoots every active day" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-light-compact.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-dark-compact.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-light.svg" />
+    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-dark.svg" width="100%" alt="My contribution graph as a falling-block puzzle: each active week drops into place, then a pixel cat cheers" />
   </picture>
 </p>
 
 <details>
-<summary><b>🐍 Classic snake</b> · <b>🧊 3D view</b></summary>
+<summary><b>🚀 Space shooter</b> · <b>🐍 Classic snake</b> · <b>🧊 3D view</b></summary>
 <br>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light-compact.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark-compact.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light.svg" />
+    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark.svg" width="100%" alt="My contribution graph as a space shooter game" />
+  </picture>
+</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/output/github-contribution-grid-snake.svg" width="100%" />
 </p>

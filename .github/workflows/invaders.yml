@@ -1,4 +1,4 @@
-name: Generate Contrib Invaders
+name: Generate Contrib Games
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - ".github/scripts/arcade.py"
+      - ".github/scripts/**"
       - ".github/workflows/invaders.yml"
 
 permissions:
@@ -19,10 +19,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build space-shooter SVGs from the contribution graph
+      - name: Build the game SVGs from the contribution graph
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/arcade.py --user ${{ github.repository_owner }} --out dist
+        run: |
+          python3 .github/scripts/drop.py --user ${{ github.repository_owner }} --out dist
+          python3 .github/scripts/arcade.py --user ${{ github.repository_owner }} --out dist
 
       # Separate branch, so the snake's "output" branch is never touched
       - name: Publish to the arcade branch

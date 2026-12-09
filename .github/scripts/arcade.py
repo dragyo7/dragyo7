@@ -8,6 +8,7 @@ No third-party packages. Usage:
   python arcade.py --input sample.json --out dist      # offline test
 """
 import argparse
+import base64
 import datetime as dt
 import json
 import os
@@ -85,6 +86,16 @@ PAD_X, TOP = 20, 44            # grid origin
 SHIP_GAP = 42                  # space between grid bottom and ship
 
 
+def pixel_font_css():
+    """Embed the Press Start 2P subset (SIL OFL) so text looks the same everywhere."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pixel.woff2")
+    if not os.path.exists(path):
+        return ""
+    data = base64.b64encode(open(path, "rb").read()).decode()
+    return ("@font-face{font-family:px;"
+            f"src:url(data:font/woff2;base64,{data}) format('woff2')}}")
+
+
 def pct(t, total):
     return f"{max(0.0, min(100.0, t / total * 100)):.3f}%"
 
@@ -138,11 +149,11 @@ def render(days, theme, user, total_contrib, compact=False):
     def cy(row):
         return TOP + row * PITCH + CELL / 2
 
-    css, svg = [], []
+    css, svg = [pixel_font_css()], []
     css.append(
         f".a{{animation-duration:{T:.2f}s;animation-iteration-count:infinite;"
         "animation-timing-function:linear}"
-        "text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}"
+        "text{font-family:px,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}"
         ".fx{transform-box:fill-box;transform-origin:center}"
         "@media (prefers-reduced-motion:reduce){.a{animation:none!important}"
         ".hide-rm{display:none}}")
@@ -163,10 +174,10 @@ def render(days, theme, user, total_contrib, compact=False):
     css.append("@keyframes tw{0%,100%{opacity:.15}50%{opacity:.8}}")
 
     # HUD
-    svg.append(f'<text x="{PAD_X}" y="27" font-size="14" font-weight="700" '
-               f'fill="{p["text"]}" letter-spacing="2">{"INVADERS" if compact else "CONTRIB INVADERS"}</text>')
-    svg.append(f'<text x="{width-PAD_X}" y="27" font-size="13" text-anchor="end" '
-               f'fill="{p["dim"]}" letter-spacing="1">HI {total_contrib:06d}</text>')
+    svg.append(f'<text x="{PAD_X}" y="27" font-size="11" '
+               f'fill="{p["text"]}">{"INVADERS" if compact else "CONTRIB INVADERS"}</text>')
+    svg.append(f'<text x="{width-PAD_X}" y="27" font-size="9" text-anchor="end" '
+               f'fill="{p["dim"]}">HI {total_contrib:06d}</text>')
 
     # score frames
     score, frames = 0, [(0.0, 0)]
@@ -188,8 +199,8 @@ def render(days, theme, user, total_contrib, compact=False):
             css.append(f"@keyframes {k}{{0%,{pct(max(t0 - 0.001, 0), T)}{{opacity:0}}"
                        f"{a},{b}{{opacity:1}}{pct(t1 + 0.001, T)},100%{{opacity:0}}}}")
         svg.append(f'<text class="a{" hide-rm" if i else ""}" style="animation-name:{k}" '
-                   f'x="{width/2:.0f}" y="27" font-size="14" text-anchor="middle" '
-                   f'fill="{p["text"]}" letter-spacing="1">SCORE {s:06d}</text>')
+                   f'x="{width/2:.0f}" y="27" font-size="10" text-anchor="middle" '
+                   f'fill="{p["text"]}">SCORE {s:06d}</text>')
 
     # grid cells
     hit_of = {(e["col"], e["row"]): e for e in events}
@@ -259,12 +270,12 @@ def render(days, theme, user, total_contrib, compact=False):
                f"{pct(clear + 0.2, T)},{pct(respawn - 0.3, T)}{{opacity:1}}"
                f"{pct(respawn, T)},100%{{opacity:0}}}}")
     svg.append(f'<text class="a hide-rm" style="animation-name:wc" x="{width/2:.0f}" '
-               f'y="{TOP + grid_h / 2 + 5:.0f}" font-size="20" font-weight="700" '
-               f'text-anchor="middle" fill="{p["text"]}" letter-spacing="4" '
+               f'y="{TOP + grid_h / 2 + 5:.0f}" font-size="16" '
+               f'text-anchor="middle" fill="{p["text"]}" '
                f'opacity="0">WAVE CLEAR</text>')
 
     # footer
-    svg.append(f'<text x="{PAD_X}" y="{height - 10}" font-size="12" fill="{p["dim"]}">'
+    svg.append(f'<text x="{PAD_X}" y="{height - 10}" font-size="8" fill="{p["dim"]}">'
                f'@{user} · {total_contrib} contributions{"" if compact else " in the last year"}</text>')
 
     title = f"{user}'s contribution graph as a space shooter game"
