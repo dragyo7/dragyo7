@@ -170,24 +170,16 @@ and improving through consistent, intentional work.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-light-compact.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-dark-compact.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-light.svg" />
-    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/drop-dark.svg" width="100%" alt="My contribution graph as a falling-block puzzle: each active week drops into place, then a pixel cat cheers" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light-compact.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark-compact.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light.svg" />
+    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark.svg" width="100%" alt="Space Bounty: my contribution graph as a retro space-western shooter. A red fighter hunts every active day as a bounty." />
   </picture>
 </p>
 
 <details>
-<summary><b>🚀 Space shooter</b> · <b>🐍 Classic snake</b> · <b>🧊 3D view</b></summary>
+<summary><b>🐍 Classic snake</b> · <b>🧊 3D view</b></summary>
 <br>
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light-compact.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark-compact.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-light.svg" />
-    <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/arcade/invaders-dark.svg" width="100%" alt="My contribution graph as a space shooter game" />
-  </picture>
-</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
