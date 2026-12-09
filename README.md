@@ -39,8 +39,9 @@ and improving through consistent, intentional work.
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/abhyudaya-aware"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg" alt="LinkedIn" /></a>
-  <a href="https://github.com/dragyo7?tab=repositories"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github2.svg" alt="All repositories" /></a>
+  <img src="./assets/tags/open-to-internships.svg" alt="Open to internships" height="30" />
+  <a href="https://www.linkedin.com/in/abhyudaya-aware"><img src="./assets/tags/linkedin.svg" alt="LinkedIn" height="30" /></a>
+  <a href="https://github.com/dragyo7?tab=repositories"><img src="./assets/tags/all-repos.svg" alt="All repositories" height="30" /></a>
 </p>
 
 <p>Computer Engineering · Class of 2027 · Nagpur, India<br><b>Open to 6-month internships</b></p>
@@ -81,20 +82,51 @@ and improving through consistent, intentional work.
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="25" /> Skills
 
-![C](https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c2.svg)
-![C++](https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++2.svg)
-![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg)
-![JavaScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript1.svg)
-![HTML5](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html2.svg)
-![Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg)
-![FastAPI](https://ziadoua.github.io/m3-Markdown-Badges/badges/FastAPI/fastapi2.svg)
-![PyTorch](https://ziadoua.github.io/m3-Markdown-Badges/badges/PyTorch/pytorch2.svg)
-![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript2.svg)
-![React](https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react2.svg)
-![Kotlin](https://ziadoua.github.io/m3-Markdown-Badges/badges/Kotlin/kotlin2.svg)
-![MySQL](https://ziadoua.github.io/m3-Markdown-Badges/badges/MySQL/mysql2.svg)
-![Java](https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java2.svg)
-![Git](https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git2.svg)
+<!-- Pixel tags: regenerate with  python .github/scripts/tags.py --out assets/tags -->
+<p>
+  <sub><b>Languages</b></sub><br>
+  <img src="./assets/tags/python.svg" alt="Python" height="30" />
+  <img src="./assets/tags/java.svg" alt="Java" height="30" />
+  <img src="./assets/tags/c.svg" alt="C" height="30" />
+  <img src="./assets/tags/cpp.svg" alt="C++" height="30" />
+  <img src="./assets/tags/kotlin.svg" alt="Kotlin" height="30" />
+  <img src="./assets/tags/typescript.svg" alt="TypeScript" height="30" />
+  <img src="./assets/tags/javascript.svg" alt="JavaScript" height="30" />
+</p>
+
+<p>
+  <sub><b>AI / ML</b></sub><br>
+  <img src="./assets/tags/pytorch.svg" alt="PyTorch" height="30" />
+  <img src="./assets/tags/rag.svg" alt="RAG" height="30" />
+  <img src="./assets/tags/nlp.svg" alt="NLP" height="30" />
+  <img src="./assets/tags/speech-ai.svg" alt="Speech AI" height="30" />
+  <img src="./assets/tags/faiss.svg" alt="FAISS" height="30" />
+</p>
+
+<p>
+  <sub><b>Backend &amp; data</b></sub><br>
+  <img src="./assets/tags/fastapi.svg" alt="FastAPI" height="30" />
+  <img src="./assets/tags/flask.svg" alt="Flask" height="30" />
+  <img src="./assets/tags/express.svg" alt="Express" height="30" />
+  <img src="./assets/tags/websockets.svg" alt="WebSockets" height="30" />
+  <img src="./assets/tags/mysql.svg" alt="MySQL" height="30" />
+  <img src="./assets/tags/supabase.svg" alt="Supabase" height="30" />
+</p>
+
+<p>
+  <sub><b>Frontend &amp; mobile</b></sub><br>
+  <img src="./assets/tags/react.svg" alt="React" height="30" />
+  <img src="./assets/tags/jetpack-compose.svg" alt="Jetpack Compose" height="30" />
+  <img src="./assets/tags/html5.svg" alt="HTML5" height="30" />
+</p>
+
+<p>
+  <sub><b>Tools</b></sub><br>
+  <img src="./assets/tags/linux.svg" alt="Linux" height="30" />
+  <img src="./assets/tags/git.svg" alt="Git" height="30" />
+  <img src="./assets/tags/github-actions.svg" alt="GitHub Actions" height="30" />
+</p>
+
 
 <sup><sup><sup>learning properly, one step at a time ⚙️</sup></sup></sup>
 
@@ -140,10 +172,10 @@ and improving through consistent, intentional work.
 
 <p>
   <a href="https://github.com/dragyo7">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github2.svg">
+    <img src="./assets/tags/github.svg" alt="GitHub" height="30">
   </a>
   <a href="https://www.linkedin.com/in/abhyudaya-aware">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg">
+    <img src="./assets/tags/linkedin.svg" alt="LinkedIn" height="30">
   </a>
   <!-- Add your real invite links, then uncomment:
   <a href="YOUR_DISCORD_LINK"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord2.svg"></a>
