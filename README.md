@@ -210,11 +210,8 @@ and improving through consistent, intentional work.
 </p>
 
 <details>
-<summary><b>🐍 Classic snake</b> · <b>🧊 3D view</b></summary>
+<summary><b>🧊 3D view</b></summary>
 <br>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dragyo7/dragyo7/output/github-contribution-grid-snake.svg" width="100%" />
-</p>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph" />
 </p>
