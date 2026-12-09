@@ -79,7 +79,7 @@ and improving through consistent, intentional work.
 <!--  SKILLS                                           -->
 <!-- ================================================= -->
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist.png" width="25" /> Skills
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="25" /> Skills
 
 ![C](https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c2.svg)
 ![C++](https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++2.svg)
