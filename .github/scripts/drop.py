@@ -162,7 +162,7 @@ def render(days, theme, user, total, compact=False):
         else:
             css.append(f"@keyframes {k}{{0%{{opacity:0}}{pct(t0, T)}{{opacity:1}}"
                        f"{pct(t1, T)}{{opacity:0}}}}")
-        cls = "a st" + (" rm" if i else "")
+        cls = "a st rm"
         svg.append(f'<text class="{cls}" style="animation-name:{k}" x="{width/2:.0f}" '
                    f'y="28" font-size="10" text-anchor="middle" fill="{p["text"]}">'
                    f'SCORE {sc:06d}</text>')
@@ -268,7 +268,7 @@ def render(days, theme, user, total, compact=False):
     hop += "100%{transform:translateY(0)}}"
     css.append(hop)
     svg.append(f'<g transform="translate({cx0:.1f},{cy0:.1f})">'
-               f'<g class="a rm" style="animation-name:hop">'
+               f'<g class="a" style="animation-name:hop">'
                f'<g style="animation:bob .9s steps(2) infinite">{"".join(pix)}</g></g></g>')
     # speech bubble
     bw, bh = 58, 18

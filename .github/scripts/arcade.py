@@ -198,9 +198,14 @@ def render(days, theme, user, total_contrib, compact=False):
         else:
             css.append(f"@keyframes {k}{{0%,{pct(max(t0 - 0.001, 0), T)}{{opacity:0}}"
                        f"{a},{b}{{opacity:1}}{pct(t1 + 0.001, T)},100%{{opacity:0}}}}")
-        svg.append(f'<text class="a{" hide-rm" if i else ""}" style="animation-name:{k}" '
+        svg.append(f'<text class="a hide-rm" style="animation-name:{k}" '
                    f'x="{width/2:.0f}" y="27" font-size="10" text-anchor="middle" '
                    f'fill="{p["text"]}">SCORE {s:06d}</text>')
+
+    # reduced motion: show the final score instead of the animated counter
+    svg.append(f'<text class="rmshow" x="{width/2:.0f}" y="27" font-size="10" '
+               f'text-anchor="middle" fill="{p["text"]}" opacity="0">SCORE {score:06d}</text>')
+    css.append("@media (prefers-reduced-motion:reduce){.rmshow{opacity:1}}")
 
     # grid cells
     hit_of = {(e["col"], e["row"]): e for e in events}
