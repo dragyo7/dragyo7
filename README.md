@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dragyo7"><img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=18&duration=4000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=50&lines=Hello+There;I'm+Abhyudaya;CS+Student+%7C+Builder+%7C+AI+Explorer;Building+AI-Powered+Learning+Systems;Learning+in+Public" /></a>
+  <a href="https://github.com/dragyo7"><img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=18&duration=4000&pause=1000&color=E9C46A&center=true&vCenter=true&width=760&height=50&lines=Hello+There;I'm+Abhyudaya;CS+Student+%7C+Builder+%7C+AI+Explorer;Building+AI-Powered+Learning+Systems;Learning+in+Public" /></a>
 </p>
 
 # Hi <a href="https://github.com/dragyo7"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" /></a>, I'm Abhyudaya
@@ -90,12 +90,10 @@ Computer Engineering student (class of 2027) in Nagpur, India. I build backend-h
 </details>
 
 <p align="center">
-  <a href="https://github.com/dragyo7"><img src="https://github-readme-streak-stats.herokuapp.com/?user=dragyo7&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/dragyo7"><img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dragyo7&hide_border=true&background=101119&ring=E63946&fire=F4A261&currStreakNum=F1E3C8&currStreakLabel=E9C46A&sideNums=F1E3C8&sideLabels=9A8F7E&dates=9A8F7E&stroke=3A2C2C" /></a>
+  <a href="https://open.spotify.com/user/31n23wbprs6s2yhv4abggycikwme"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31n23wbprs6s2yhv4abggycikwme&cover_image=false&show_offline=false&interchange=false&profanity=false&hide_remaster=true&theme=default&background_color=101119&bar_color=e9c46a&bar_color_cover=false" alt="Now playing on Spotify" height="170" /></a>
 </p>
-
-<!-- Spotify card: log in at https://github.com/kittinan/spotify-github-profile ,
-     then add the card here with your new uid. -->
 
 <p align="center"><sub>Building quietly. Improving daily.</sub></p>
 
-<a href="https://github.com/dragyo7"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=110&section=footer" width="100%" /></a>
+<a href="https://github.com/dragyo7"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:101119,50:9e3a2b,100:e9c46a&height=110&section=footer" width="100%" /></a>
